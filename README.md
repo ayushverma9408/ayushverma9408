@@ -458,11 +458,11 @@ The map below groups the technologies and concepts I'm learning and applying.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/ayushverma9408/ayushverma9408/output/github-contribution-grid-snake-dark.svg">
+      srcset="https://raw.githubusercontent.com/ayushverma9408/ayushverma9408/output/github-contribution-grid-snake-dark.svg?v=20261216">
     <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/ayushverma9408/ayushverma9408/output/github-contribution-grid-snake.svg">
+      srcset="https://raw.githubusercontent.com/ayushverma9408/ayushverma9408/output/github-contribution-grid-snake.svg?v=20261216">
     <img alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/ayushverma9408/ayushverma9408/output/github-contribution-grid-snake.svg"
+      src="https://raw.githubusercontent.com/ayushverma9408/ayushverma9408/output/github-contribution-grid-snake.svg?v=20261216"
       width="100%"/>
   </picture>
 </p>
@@ -473,11 +473,11 @@ The map below groups the technologies and concepts I'm learning and applying.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/ayushverma9408/ayushverma9408/output/pacman-contribution-graph-dark.svg">
+      srcset="https://raw.githubusercontent.com/ayushverma9408/ayushverma9408/output/pacman-contribution-graph-dark.svg?v=20261216">
     <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/ayushverma9408/ayushverma9408/output/pacman-contribution-graph.svg">
+      srcset="https://raw.githubusercontent.com/ayushverma9408/ayushverma9408/output/pacman-contribution-graph.svg?v=20261216">
     <img alt="Pacman Contribution Graph"
-      src="https://raw.githubusercontent.com/ayushverma9408/ayushverma9408/output/pacman-contribution-graph.svg"
+      src="https://raw.githubusercontent.com/ayushverma9408/ayushverma9408/output/pacman-contribution-graph.svg?v=20261216"
       width="100%"/>
   </picture>
 </p>
