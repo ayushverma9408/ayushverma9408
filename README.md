@@ -215,8 +215,8 @@ The map below groups the technologies and concepts I'm learning and applying.
     <img src="https://img.shields.io/badge/LeetCode-AYUSHVERMA9408-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
   </a>
   &nbsp;
-  <a href="https://codeforces.com/profile/ayushverma9408">
-    <img src="https://img.shields.io/badge/Codeforces-ayushverma9408-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
+  <a href="https://codeforces.com/profile/mereko_kya_matlab_bhai">
+    <img src="https://img.shields.io/badge/Codeforces-mereko_kya_matlab_bhai-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
   </a>
   &nbsp;
   <a href="https://www.codechef.com/users/ayushverma9408">
@@ -225,15 +225,15 @@ The map below groups the technologies and concepts I'm learning and applying.
 </p>
 
 <p align="center">
-  <img src="https://cf.leed.at?id=ayushverma9408" alt="Codeforces Rating Graph"/>
+  <img src="https://cf.leed.at?id=mereko_kya_matlab_bhai" alt="Codeforces Rating Graph"/>
 </p>
 </p>
 <p align="center">
   <a href="https://leetcode.com/u/AYUSHVERMA9408/">
     <img src="https://leetcard.jacoblin.cool/AYUSHVERMA9408?theme=dark&ext=contest" width="49%" />
   </a>
-  <a href="https://codeforces.com/profile/ayushverma9408">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=ayushverma9408" width="49%" />
+  <a href="https://codeforces.com/profile/mereko_kya_matlab_bhai">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=mereko_kya_matlab_bhai" width="49%" />
   </a>
 </p>
 
@@ -263,7 +263,7 @@ The map below groups the technologies and concepts I'm learning and applying.
 | Platform | Profile |
 |----------|---------|
 | 🟠 LeetCode | **AYUSHVERMA9408** |
-| 🔵 Codeforces | [**ayushverma9408**](https://codeforces.com/profile/ayushverma9408) |
+| 🔵 Codeforces | [**mereko_kya_matlab_bhai**](https://codeforces.com/profile/mereko_kya_matlab_bhai) |
 | 🟤 CodeChef | [**ayushverma9408**](https://www.codechef.com/users/ayushverma9408) |
 
 </div>
@@ -367,7 +367,7 @@ The map below groups the technologies and concepts I'm learning and applying.
   <a href="https://www.codechef.com/users/ayushverma9408">
     <img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
   </a>
-  <a href="https://codeforces.com/profile/ayushverma9408">
+  <a href="https://codeforces.com/profile/mereko_kya_matlab_bhai">
     <img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
   </a>
   <a href="https://leetcode.com/u/AYUSHVERMA9408/">
